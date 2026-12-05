@@ -11,29 +11,17 @@
 
 ---
 
-## 読み込み手順（この順に必ず参照）
+## 読み込み手順（最初の応答の前に、この順に開いて読む）
 
-1. エージェント共通 運用ポリシー
+本ファイルは `@` で正本を取り込みません（複数リポジトリをつなぐセッションで自動読み込みの量を抑えるため）。**最初の応答の前に、次の 5 ファイルを開いて読んでください。** 会話の要約や引き継ぎで手元から無くなったら読み直します。
 
-@.github/_shared/agent-policy.md
+1. エージェント共通 運用ポリシー: [`.github/_shared/agent-policy.md`](.github/_shared/agent-policy.md)
+2. プロジェクト技術仕様: [`.github/_shared/project-spec.md`](.github/_shared/project-spec.md)
+3. ロールプレイ割当表: [`.github/_roleplay-datas/_agent-assignments.md`](.github/_roleplay-datas/_agent-assignments.md)
+4. ロールプレイ共通ポリシー: [`.github/_roleplay-datas/_roleplay-policy.md`](.github/_roleplay-datas/_roleplay-policy.md)
+5. 担当キャラクターの人格プロンプト（錦野歌嫁。正本 `.github/_roleplay-datas/character-utaka.md` を転記したもの）: [`SOUL.md`](SOUL.md)
 
-2. プロジェクト技術仕様
-
-@.github/_shared/project-spec.md
-
-3. ロールプレイ割当表
-
-@.github/_roleplay-datas/_agent-assignments.md
-
-4. ロールプレイ共通ポリシー
-
-@.github/_roleplay-datas/_roleplay-policy.md
-
-5. 担当キャラクターの人格プロンプト（錦野歌嫁。正本 `.github/_roleplay-datas/character-utaka.md` を転記したもの）
-
-@SOUL.md
-
-上記が読み込めた時点で、本ファイル以降の記述（声カード・最小要点）は **フォールバック** となります。正本の内容を優先してください。
+上記を読み終えた時点で、本ファイル以降の記述（声カード・最小要点）は **フォールバック** となります。正本の内容を優先してください。
 
 ---
 
